@@ -1,0 +1,36 @@
+# dependancies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files -Never commit these
+.Env
+client/.env
+server/.env
+
+# Build ourputs
+dist/
+client/dist/
+server/dist/
+Build/
+
+# Vite cache
+.vite/
+client/.vite/
+
+# Typescript build info
+*.tsbuildinfo
+
+#macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.Log 
+npm-debug.log*
+
+# Test coverage 
+coverage/
