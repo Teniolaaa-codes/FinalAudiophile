@@ -44,7 +44,7 @@ const products = [
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781693346/xx99markiiGalleryImg2_n5g89h.png",
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781693346/xx99markiiGalleryImg3_jymyqd.png",
     ],
-    isNew: true,
+    isNewArrival: true,
   },
   // product 2
   {
@@ -68,7 +68,7 @@ const products = [
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694952/xx99markiGalleryImg2_d0yqvw.png",
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694953/xx99markiGalleryImg3_gaqpup.png",
     ],
-    isNew: false,
+    isNewArrival: false,
   },
   // product 3
   {
@@ -92,7 +92,7 @@ const products = [
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694951/xx59hdphnGalleryImg2_k2gfmn.png",
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694951/xx59hdphnGalleryImg3_n1jktq.png",
     ],
-    isNew: false,
+    isNewArrival: false,
   },
   // product 4
   {
@@ -117,7 +117,7 @@ const products = [
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694959/zx9speakerGalleryImg2_fc6vxq.png",
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694959/zx9speakerGalleryImg3_etauow.png",
     ],
-    isNew: true,
+    isNewArrival: true,
   },
   // product 5
   {
@@ -142,7 +142,7 @@ const products = [
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694956/zx7speakerGalleryImg2_z3v6wy.png",
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694958/zx7speakerGalleryImg3_w6b9tq.png",
     ],
-    isNew: false,
+    isNewArrival: false,
   },
   // product 6
   {
@@ -167,7 +167,7 @@ const products = [
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694954/yx1wirelessGalleryImg2_zrewbq.png",
       "https://res.cloudinary.com/ddgb7e5w1/image/upload/v1781694955/yx1wirelessGalleryImg3_cn4iwu.png",
     ],
-    isNew: true,
+    isNewArrival: true,
   },
 ];
 

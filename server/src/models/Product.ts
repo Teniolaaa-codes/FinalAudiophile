@@ -65,7 +65,7 @@ const productSchema = new Schema<IProduct>(
 
     //   Whether to show the "New Product" badge on the product
 
-    isNew: {
+    isNewArrival: {
       type: Boolean,
       default: false,
     },
